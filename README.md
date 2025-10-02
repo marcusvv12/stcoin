@@ -1,0 +1,2 @@
+# stcoin
+Student Coin
